@@ -13,6 +13,6 @@ then
     exit 1
 fi
 
-php composer-setup.php --version=2.8.1 --install-dir=/var
+php composer-setup.php --version=2.11.4 --install-dir=/var
 rm composer-setup.php
 mv /var/composer.phar /usr/local/bin/composer
