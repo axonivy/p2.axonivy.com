@@ -18,7 +18,8 @@ pipeline {
     stage('build') {
       agent {
 	      dockerfile {
-	        dir 'docker/apache'    
+	        dir 'build'
+	        filename 'Dockerfile.composer'
 	      }
 	    }
       steps {
