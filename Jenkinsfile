@@ -33,7 +33,7 @@ pipeline {
       	junit 'phpunit-junit.xml'
 
         script {
-          if (env.BRANCH_NAME == 'master') {
+          if (env.BRANCH_NAME == 'main') {
             sh 'composer require --dev cyclonedx/cyclonedx-php-composer --no-progress'
             sh 'composer CycloneDX:make-sbom --output-format=JSON --output-file=bom.json'
             uploadBOM(projectName: 'p2.axonivy.com', projectVersion: 'master', bomFile: 'bom.json')
