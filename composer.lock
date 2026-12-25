@@ -127,16 +127,16 @@
         },
         {
             "name": "nelexa/zip",
-            "version": "4.1.0",
+            "version": "4.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Ne-Lexa/php-zip.git",
-                "reference": "e2fb47c8e740d4709c8229973f05070bffa8008e"
+                "reference": "b5154eaca687522e577db4dcbfab918b4d5e58fe"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Ne-Lexa/php-zip/zipball/e2fb47c8e740d4709c8229973f05070bffa8008e",
-                "reference": "e2fb47c8e740d4709c8229973f05070bffa8008e",
+                "url": "https://api.github.com/repos/Ne-Lexa/php-zip/zipball/b5154eaca687522e577db4dcbfab918b4d5e58fe",
+                "reference": "b5154eaca687522e577db4dcbfab918b4d5e58fe",
                 "shasum": ""
             },
             "require": {
@@ -194,10 +194,10 @@
             ],
             "support": {
                 "issues": "https://github.com/Ne-Lexa/php-zip/issues",
-                "source": "https://github.com/Ne-Lexa/php-zip/tree/4.1.0"
+                "source": "https://github.com/Ne-Lexa/php-zip/tree/4.1.1"
             },
-            "time": "2026-11-05T21:28:38+00:00",
-            "published-time": "2026-11-05T21:32:10+00:00"
+            "time": "2026-12-25T06:04:16+00:00",
+            "published-time": "2026-12-25T06:32:34+00:00"
         },
         {
             "name": "nikic/fast-route",
